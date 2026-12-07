@@ -10,6 +10,12 @@ public class User {
     private final String role;
     private final boolean aktif;
 
+    // Data profil (UAS I - Profil Saya)
+    private String namaLengkap;
+    private String email;
+    private String noHp;
+    private String foto;
+
     public User(int idUser, String username, String role, boolean aktif) {
         this.idUser = idUser;
         this.username = username;
@@ -31,6 +37,38 @@ public class User {
 
     public boolean isAktif() {
         return aktif;
+    }
+
+    public String getNamaLengkap() {
+        return namaLengkap == null ? "" : namaLengkap;
+    }
+
+    public void setNamaLengkap(String namaLengkap) {
+        this.namaLengkap = namaLengkap;
+    }
+
+    public String getEmail() {
+        return email == null ? "" : email;
+    }
+
+    public void setEmail(String email) {
+        this.email = email;
+    }
+
+    public String getNoHp() {
+        return noHp == null ? "" : noHp;
+    }
+
+    public void setNoHp(String noHp) {
+        this.noHp = noHp;
+    }
+
+    public String getFoto() {
+        return foto == null ? "" : foto;
+    }
+
+    public void setFoto(String foto) {
+        this.foto = foto;
     }
 
     public boolean isAdmin() {
